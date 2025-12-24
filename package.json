@@ -1,0 +1,28 @@
+{
+  "name": "intro-to-backend",
+  "version": "1.0.0",
+  "description": "My first backend",
+  "homepage": "https://github.com/makaundeti41-creator/Intro-to-backend#readme",
+  "bugs": {
+    "url": "https://github.com/makaundeti41-creator/Intro-to-backend/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/makaundeti41-creator/Intro-to-backend.git"
+  },
+  "license": "ISC",
+  "author": "Erick",
+  "type": "module",
+  "main": "Backend/src/index.js",
+  "scripts": {
+    "start": "node Backend/src/index.js",
+    "dev": "nodemon Backend/src/index.js"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "mongoose": "^9.0.2",
+    "nodemon": "^3.1.11"
+  }
+}
